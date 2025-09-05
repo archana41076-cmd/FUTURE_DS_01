@@ -1,2 +1,16 @@
 # FUTURE_DS_01
-Developed an interactive Business Sales Dashboard using Power BI to analyze e-commerce data, highlighting best-selling products, sales trends, and revenue distribution. Applied data cleaning, DAX measures, and visualization techniques to uncover key business insights. Enhanced decision-making with interactive KPIs and filters for detailed analysis.
+
+## Dataset
+Superstore dataset (sample e-commerce sales data)
+
+## Task
+Analyze e-commerce data to identify best-selling products, revenue trends, and high-performing categories using Power BI.
+
+## Skills Gained
+- Data cleaning
+- DAX
+- Trend analysis
+- Business storytelling
+
+## Deliverable
+Interactive Power BI dashboard with visuals and insights to support data-driven business decisions.
